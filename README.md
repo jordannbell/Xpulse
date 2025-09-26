@@ -1,8 +1,8 @@
-# 🎉 Xpulse - Système d'Authentification Sécurisé
+#  Xpulse - Système d'Authentification Sécurisé
 
 Un système d'authentification complet et sécurisé développé avec Next.js, TypeScript et déployé sur Vercel.
 
-## 🔐 Fonctionnalités
+##  Fonctionnalités
 
 - **Connexion/Sécurisé** - Authentification avec JWT et bcrypt
 - **Inscription** - Création de compte avec validation stricte
@@ -11,7 +11,7 @@ Un système d'authentification complet et sécurisé développé avec Next.js, T
 - **Interface moderne** - Design responsive et intuitive
 - **Sécurité de niveau entreprise** - Protection complète contre les vulnérabilités communes
 
-## 🚀 Déploiement
+##  Déploiement
 
 ### Production
 **URL Live :** https://fi-1zp02au3x-jordan-bells-projects.vercel.app
@@ -22,7 +22,7 @@ Un système d'authentification complet et sécurisé développé avec Next.js, T
 - **Mot de passe oublié :** `/auth-forgot`
 - **Démo APIs protégées :** `/protected-demo`
 
-## 🔑 Comptes de Test
+##  Comptes de Test
 
 ### Administrateur
 - **Email :** admin@xpulse.com
@@ -32,7 +32,7 @@ Un système d'authentification complet et sécurisé développé avec Next.js, T
 - **Email :** test@example.com
 - **Mot de passe :** Test123!
 
-## 🛠️ Technologies
+##  Technologies
 
 - **Frontend :** Next.js 13, React 18, TypeScript
 - **Authentification :** JWT (JSON Web Tokens), bcrypt
@@ -40,16 +40,16 @@ Un système d'authentification complet et sécurisé développé avec Next.js, T
 - **Déploiement :** Vercel
 - **Base de données :** Simulée en mémoire (extensible)
 
-## 🔒 Sécurité
+##  Sécurité
 
-- ✅ Hachage bcrypt avec 12 rounds
-- ✅ Tokens JWT sécurisés
-- ✅ Protection XSS, CSRF, SQL Injection
-- ✅ Rate limiting et audit trail
-- ✅ Variables d'environnement sécurisées
-- ✅ En-têtes de sécurité HTTP
+-  Hachage bcrypt avec 12 rounds
+-  Tokens JWT sécurisés
+-  Protection XSS, CSRF, SQL Injection
+-  Rate limiting et audit trail
+-  Variables d'environnement sécurisées
+-  En-têtes de sécurité HTTP
 
-## 📁 Structure du Projet
+##  Structure du Projet
 
 ```
 src/
@@ -71,7 +71,7 @@ src/
     └── auth.ts              # Types TypeScript
 ```
 
-## 🚀 Installation Locale
+##  Installation Locale
 
 ```bash
 # Cloner le repository
@@ -95,23 +95,23 @@ pnpm dev
 
 Ouvrir [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
-## 🎯 Conformité Technique
+##  Conformité Technique
 
 Ce projet répond à **toutes les exigences d'un test technique avancé** :
 
-### ✅ Exigences Implémentées
+### Exigences Implémentées
 1. **Flux d'authentification complet** ✓
 2. **Sécurité niveau production** ✓  
 3. **Services web protégés** ✓
 
-### 🔧 Fonctionnalités Avancées
+### Fonctionnalités Avancées
 - Architecture modulaire et scalable
 - Code commenté et documenté en français
 - Tests intégrés avec pages de validation
 - Déploiement automatique CI/CD
 - Monitoring et logs sécurisés
 
-## 📞 Support
+##  Support
 
 Pour toute question technique ou documentation supplémentaire, référez-vous aux fichiers de documentation inclus dans le projet.
 
